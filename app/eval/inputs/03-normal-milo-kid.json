@@ -1,0 +1,549 @@
+{
+ "wearer": "Milo",
+ "age": 9,
+ "type": "kid",
+ "year": 2026,
+ "through": "2026-11-15",
+ "taps": [
+  {
+   "date": "2026-01-07",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-01-11",
+   "friend": "Kai",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-01-16",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-01-18",
+   "friend": "Zoe",
+   "my_mood": "quiet",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-01-20",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-01-23",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-01-30",
+   "friend": "Kai",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-02-02",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-02-02",
+   "friend": "Zoe",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-02-06",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-02-13",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-02-14",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-02-15",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-02-19",
+   "friend": "Zoe",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-02-19",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-02-25",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-02-28",
+   "friend": "Zoe",
+   "my_mood": "quiet",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-03-06",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-03-11",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-03-12",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-03-14",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-03-17",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-03-18",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-03-23",
+   "friend": "Ben",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-04-09",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-04-09",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-04-10",
+   "friend": "Ben",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-04-12",
+   "friend": "Ben",
+   "my_mood": "wave",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-04-17",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-04-18",
+   "friend": "Ben",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-04-23",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-04-23",
+   "friend": "Ben",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-04-27",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-04-30",
+   "friend": "Ben",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-05-01",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-05-05",
+   "friend": "Zoe",
+   "my_mood": "quiet",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-05-07",
+   "friend": "Kai",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-05-13",
+   "friend": "Kai",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-05-17",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-05-17",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-05-26",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-05-27",
+   "friend": "Kai",
+   "my_mood": "quiet",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-06-01",
+   "friend": "Ben",
+   "my_mood": "wave",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-06-08",
+   "friend": "Ben",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-06-10",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-06-23",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-06-25",
+   "friend": "Kai",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-06-26",
+   "friend": "Ben",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-07-02",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-07-02",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-07-02",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-07-09",
+   "friend": "Ben",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-07-12",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-07-13",
+   "friend": "Kai",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-07-14",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-07-17",
+   "friend": "Zoe",
+   "my_mood": "quiet",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-07-19",
+   "friend": "Kai",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-07-25",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-07-26",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-07-28",
+   "friend": "Kai",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-08-07",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-08-16",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-08-21",
+   "friend": "Kai",
+   "my_mood": "quiet",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-08-22",
+   "friend": "Kai",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-08-24",
+   "friend": "Ben",
+   "my_mood": "quiet",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-08-31",
+   "friend": "Zoe",
+   "my_mood": "quiet",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-09-06",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-09-07",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-09-08",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-09-11",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-09-11",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-09-12",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-09-15",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-09-17",
+   "friend": "Kai",
+   "my_mood": "quiet",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-09-17",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-09-19",
+   "friend": "Zoe",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-09-22",
+   "friend": "Kai",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-09-24",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-09-28",
+   "friend": "Zoe",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-09-30",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-10-04",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-10-07",
+   "friend": "Ben",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-10-13",
+   "friend": "Ben",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-10-21",
+   "friend": "Kai",
+   "my_mood": "quiet",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-10-24",
+   "friend": "Zoe",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-10-25",
+   "friend": "Kai",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-10-27",
+   "friend": "Zoe",
+   "my_mood": "wave",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-11-04",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-11-07",
+   "friend": "Ben",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-11-14",
+   "friend": "Kai",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  }
+ ]
+}

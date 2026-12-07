@@ -1,0 +1,295 @@
+{
+ "wearer": "Nia",
+ "age": 7,
+ "type": "kid",
+ "year": 2026,
+ "through": "2026-11-15",
+ "places": {
+  "Lincoln Elementary playground": {
+   "lat": 40.75,
+   "lng": -73.98
+  }
+ },
+ "taps": [
+  {
+   "date": "2026-01-10",
+   "friend": "Omar",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-01-11",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-01-14",
+   "friend": "Omar",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-01-22",
+   "friend": "Lucy",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-02-08",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-02-10",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-02-12",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-03-04",
+   "friend": "Lucy",
+   "my_mood": "quiet",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-03-06",
+   "friend": "Lucy",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-03-09",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-03-24",
+   "friend": "Lucy",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-04-06",
+   "friend": "Omar",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-04-16",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-04-22",
+   "friend": "Omar",
+   "my_mood": "wave",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-04-28",
+   "friend": "Lucy",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-05-10",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-05-15",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-06-03",
+   "friend": "Lucy",
+   "my_mood": "wave",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-06-04",
+   "friend": "Omar",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-06-12",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-06-14",
+   "friend": "Lucy",
+   "my_mood": "wave",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-06-20",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-06-26",
+   "friend": "Omar",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-07-07",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-07-10",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-07-24",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-07-28",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-07-28",
+   "friend": "Omar",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-08-03",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-08-11",
+   "friend": "Lucy",
+   "my_mood": "quiet",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-08-14",
+   "friend": "Lucy",
+   "my_mood": "wave",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-08-23",
+   "friend": "Lucy",
+   "my_mood": "quiet",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-08-27",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-08-28",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-09-24",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-09-25",
+   "friend": "Omar",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-09-28",
+   "friend": "Lucy",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-09-28",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-10-19",
+   "friend": "Lucy",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  },
+  {
+   "date": "2026-11-14",
+   "friend": "Omar",
+   "my_mood": "wave",
+   "friend_mood": "hang",
+   "place": "Lincoln Elementary playground"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "wearer": "Sam",
+ "age": 41,
+ "type": "adult",
+ "year": 2026,
+ "through": "2026-11-15",
+ "places": {
+  "Riverside Park": {
+   "lat": 40.801,
+   "lng": -73.972
+  }
+ },
+ "taps": [
+  {
+   "date": "2026-01-01",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-01-07",
+   "friend": "Noor",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-02-03",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-02-14",
+   "friend": "Noor",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-02-24",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-03-11",
+   "friend": "Noor",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-03-17",
+   "friend": "Noor",
+   "my_mood": "wave",
+   "friend_mood": "hang",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-03-20",
+   "friend": "Noor",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-03-23",
+   "friend": "Noor",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-03-26",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-04-23",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-04-24",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-05-28",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-06-03",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-06-13",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-06-20",
+   "friend": "Noor",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-07-06",
+   "friend": "Noor",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-07-12",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-08-02",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-09-11",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-09-16",
+   "friend": "Noor",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-09-25",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-10-06",
+   "friend": "Noor",
+   "my_mood": "wave",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-10-15",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  },
+  {
+   "date": "2026-10-31",
+   "friend": "Noor",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Riverside Park"
+  }
+ ]
+}

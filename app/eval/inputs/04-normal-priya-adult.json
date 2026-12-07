@@ -1,0 +1,513 @@
+{
+ "wearer": "Priya",
+ "age": 24,
+ "type": "adult",
+ "year": 2026,
+ "through": "2026-11-15",
+ "places": {
+  "Fort Greene Park": {
+   "lat": 40.6913,
+   "lng": -73.9745
+  },
+  "Domino Park": {
+   "lat": 40.7146,
+   "lng": -73.968
+  },
+  "Brooklyn Public Library": {
+   "lat": 40.6725,
+   "lng": -73.9681
+  }
+ },
+ "taps": [
+  {
+   "date": "2026-01-08",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-01-12",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-01-15",
+   "friend": "Lin",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-01-17",
+   "friend": "Dev",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-01-17",
+   "friend": "Dev",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-01-18",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-01-20",
+   "friend": "Sasha",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-01-21",
+   "friend": "Dev",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-02-01",
+   "friend": "Dev",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-02-10",
+   "friend": "Lin",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-02-15",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-02-22",
+   "friend": "Dev",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-02-24",
+   "friend": "Marcus",
+   "my_mood": "wave",
+   "friend_mood": "wave",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-02-25",
+   "friend": "Sasha",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-03-07",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-03-13",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-03-14",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-03-15",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-03-28",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-03-30",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-04-05",
+   "friend": "Lin",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-04-30",
+   "friend": "Dev",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-05-01",
+   "friend": "Marcus",
+   "my_mood": "wave",
+   "friend_mood": "hang",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-05-14",
+   "friend": "Sasha",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-05-17",
+   "friend": "Lin",
+   "my_mood": "wave",
+   "friend_mood": "wave",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-05-28",
+   "friend": "Lin",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-05-29",
+   "friend": "Marcus",
+   "my_mood": "wave",
+   "friend_mood": "wave",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-05-30",
+   "friend": "Lin",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-06-01",
+   "friend": "Lin",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-06-01",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "hang",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-06-04",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-06-10",
+   "friend": "Dev",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-06-13",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-06-27",
+   "friend": "Marcus",
+   "my_mood": "wave",
+   "friend_mood": "wave",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-06-27",
+   "friend": "Lin",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-07-03",
+   "friend": "Dev",
+   "my_mood": "wave",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-07-04",
+   "friend": "Dev",
+   "my_mood": "wave",
+   "friend_mood": "wave",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-07-06",
+   "friend": "Lin",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-07-07",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-07-08",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-07-10",
+   "friend": "Lin",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-07-10",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-07-10",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-07-11",
+   "friend": "Sasha",
+   "my_mood": "wave",
+   "friend_mood": "hang",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-07-12",
+   "friend": "Dev",
+   "my_mood": "quiet",
+   "friend_mood": "hang",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-07-21",
+   "friend": "Sasha",
+   "my_mood": "wave",
+   "friend_mood": "hang",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-07-26",
+   "friend": "Dev",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-08-06",
+   "friend": "Lin",
+   "my_mood": "wave",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-08-08",
+   "friend": "Lin",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-08-13",
+   "friend": "Sasha",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-08-14",
+   "friend": "Sasha",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-08-17",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-08-18",
+   "friend": "Lin",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-08-21",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-09-01",
+   "friend": "Lin",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-09-02",
+   "friend": "Lin",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-09-02",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-09-05",
+   "friend": "Marcus",
+   "my_mood": "quiet",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-09-12",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Domino Park"
+  },
+  {
+   "date": "2026-09-13",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-09-15",
+   "friend": "Lin",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-09-17",
+   "friend": "Lin",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-09-19",
+   "friend": "Marcus",
+   "my_mood": "wave",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-10-15",
+   "friend": "Lin",
+   "my_mood": "quiet",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-10-16",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-10-23",
+   "friend": "Lin",
+   "my_mood": "quiet",
+   "friend_mood": "wave",
+   "place": "Fort Greene Park"
+  },
+  {
+   "date": "2026-10-24",
+   "friend": "Dev",
+   "my_mood": "hang",
+   "friend_mood": "wave",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-10-24",
+   "friend": "Lin",
+   "my_mood": "hang",
+   "friend_mood": "hang",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-10-27",
+   "friend": "Marcus",
+   "my_mood": "hang",
+   "friend_mood": "quiet",
+   "place": "Brooklyn Public Library"
+  },
+  {
+   "date": "2026-11-04",
+   "friend": "Lin",
+   "my_mood": "quiet",
+   "friend_mood": "hang",
+   "place": "Fort Greene Park"
+  }
+ ]
+}

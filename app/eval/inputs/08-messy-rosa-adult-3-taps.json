@@ -1,0 +1,35 @@
+{
+ "wearer": "Rosa",
+ "age": 33,
+ "type": "adult",
+ "year": 2026,
+ "through": "2026-11-15",
+ "places": {
+  "Tompkins Square Park": {
+   "lat": 40.7265,
+   "lng": -73.9815
+  }
+ },
+ "taps": [
+  {
+   "date": "2026-10-03",
+   "friend": "Ines",
+   "place": "Tompkins Square Park",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-02-30",
+   "friend": "Ines",
+   "place": "Tompkins Square Park",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-07-19",
+   "friend": "Kofi",
+   "my_mood": "quiet",
+   "friend_mood": "quiet"
+  }
+ ]
+}

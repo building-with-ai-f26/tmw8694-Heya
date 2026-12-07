@@ -1,0 +1,188 @@
+{
+ "wearer": "Theo",
+ "age": 8,
+ "type": "kid",
+ "year": 2026,
+ "through": "2026-11-15",
+ "taps": [
+  {
+   "date": "2026-01-01",
+   "friend": "Max",
+   "my_mood": "wave",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-01-01",
+   "friend": "Ava ",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-01-08",
+   "friend": "Ava ",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-01-08",
+   "friend": "Max",
+   "my_mood": "Hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-01-26",
+   "friend": "Ava",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-03-07",
+   "friend": "ava",
+   "my_mood": "happy",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-04-13",
+   "friend": "Ava ",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-04-16",
+   "friend": "Max",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-04-23",
+   "friend": "Ava ",
+   "my_mood": "wave"
+  },
+  {
+   "date": "2026-05-20",
+   "friend": "Ava",
+   "my_mood": "quiet",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-06-01",
+   "friend": "Max",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-06-20",
+   "friend": "Max",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-06-21",
+   "friend": "Ava",
+   "my_mood": "hang",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-07-12",
+   "friend": "MAX",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-07-25",
+   "friend": "Ava ",
+   "my_mood": "wave",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-07-27",
+   "friend": "MAX",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-08-06",
+   "friend": "MAX",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-08-21",
+   "friend": "MAX",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-08-28",
+   "friend": "MAX",
+   "my_mood": "quiet",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-09-08",
+   "friend": "Ava ",
+   "my_mood": "wave",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-09-09",
+   "friend": "MAX",
+   "my_mood": "quiet",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-09-23",
+   "friend": "Ava",
+   "my_mood": "quiet",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-09-29",
+   "friend": "MAX",
+   "my_mood": "quiet",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-10-12",
+   "friend": "Ava",
+   "my_mood": "quiet",
+   "friend_mood": "wave"
+  },
+  {
+   "date": "2026-10-14",
+   "friend": "Ava",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  },
+  {
+   "date": "2026-10-14",
+   "friend": "Max",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-10-17",
+   "friend": "ava",
+   "my_mood": "quiet",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-10-25",
+   "friend": "Ava ",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-10-25",
+   "friend": "Max",
+   "my_mood": "hang",
+   "friend_mood": "quiet"
+  },
+  {
+   "date": "2026-10-26",
+   "friend": "Max",
+   "my_mood": "hang",
+   "friend_mood": "hang"
+  }
+ ]
+}
