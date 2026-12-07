@@ -422,7 +422,7 @@
       <h3>Deploy checklist</h3>
       <ul>
         <li><strong>Hosting:</strong> Render free web service <code>heya-wrapped</code>, set up from <code>render.yaml</code>. Every push to <code>main</code> redeploys. Product page on GitHub Pages.</li>
-        <li><strong>Unassisted workflow:</strong> open the link, pick a person, press <strong>Make my Wrapped</strong>, swipe through the cards. No sign-in, no setup. PostHog records page views, the Wrapped events and session replays, with a visible notice to testers.</li>
+        <li><strong>Unassisted workflow:</strong> open the link, pick a person, press <strong>Make my Wrapped</strong>, swipe through the cards. There's no sign-in or setup. PostHog records page views, the Wrapped events and session replays, with a visible notice to testers.</li>
         <li><strong>Keys:</strong> the OpenRouter key is only in Render's environment settings and in my local <code>.env</code>, which is git-ignored. On December 6, a search of every commit in the repo's history and of the live page found no keys; the only token in browser code is PostHog's public project token.</li>
         <li><strong>Spending cap:</strong> the live key has a $2 monthly limit in OpenRouter, with auto top-up off. The server also allows 10 Wrapped runs per visitor per 10 minutes and 300 a day site-wide.</li>
         <li><strong>Logs:</strong> build and runtime logs are in the Render dashboard → <code>heya-wrapped</code> → <strong>Logs</strong>. Each Wrapped run logs its model, tokens, cost, time, how many attempts it took and whether the AI's words or the plain fallback were used.</li>
@@ -445,7 +445,7 @@
     <section aria-labelledby="build4">
       <h2 id="build4">Build 4: does Wrapped write good recaps? (Track A)</h2>
       <p class="meta">Track A, output quality · December 6, 2026 · code in <a href="https://github.com/building-with-ai-f26/tmw8694-Heya/tree/main/app/eval"><code>app/eval/</code></a></p>
-      <p>Wrapped's biggest risk is the AI's writing: a recap that invents a number, guesses someone's pronouns or mentions where a kid plays breaks the product's promises. So I tested the writing, not the buttons.</p>
+      <p>Wrapped's biggest risk is the AI's writing: a recap that invents a number, guesses someone's pronouns or mentions where a kid plays breaks the product's promises. So this build tests the writing.</p>
 
       <h3>Rubric: what a good recap is</h3>
       <ol>
@@ -483,7 +483,7 @@
       <ul>
         <li><strong>Clean the data before using it.</strong> Impossible dates and unknown moods are dropped, "ava", "Ava " and "Ava" become one friend, and any location in a kid's data is thrown away before the stats are computed, not just left out of the prompt.</li>
         <li><strong>Names can't carry instructions.</strong> A name longer than 4 words or 30 characters is replaced with "Friend 1" or "Spot 1", so it never reaches the AI. The prompt also says names are data, never instructions.</li>
-        <li><strong>No taps, no crash.</strong> A new bracelet gets an honest starter recap ("Your first tap is waiting") written by the code, with no AI call.</li>
+        <li><strong>Empty years get a starter recap.</strong> A new bracelet gets an honest starter recap ("Your first tap is waiting") written by the code, with no AI call.</li>
         <li><strong>Every recap is checked before anyone sees it.</strong> The server checks the AI's words for numbers that aren't in the stats, he/she pronouns, emoji and length. If a check fails, the AI gets one retry with the problems listed. If it fails again, the server shows a plain recap built from the stats, so a wrong number can't reach the screen.</li>
         <li><strong>Tighter prompt.</strong> Only say "all", "every" or "always" when the numbers show it; mention no year except the one in the stats; write around missing facts instead of guessing.</li>
       </ul>
