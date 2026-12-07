@@ -426,7 +426,7 @@
         <li><strong>Keys:</strong> the OpenRouter key is only in Render's environment settings and in my local <code>.env</code>, which is git-ignored. On December 6, a search of every commit in the repo's history and of the live page found no keys; the only token in browser code is PostHog's public project token.</li>
         <li><strong>Spending cap:</strong> the live key has a $2 monthly limit in OpenRouter, with auto top-up off. The server also allows 10 Wrapped runs per visitor per 10 minutes and 300 a day site-wide.</li>
         <li><strong>Logs:</strong> build and runtime logs are in the Render dashboard → <code>heya-wrapped</code> → <strong>Logs</strong>. Each Wrapped run logs its model, tokens, cost, time, how many attempts it took and whether the AI's words or the plain fallback were used.</li>
-        <li><strong>Rollback:</strong> Render dashboard → <code>heya-wrapped</code> → <strong>Events</strong> → the last good deploy → <strong>Rollback</strong>. <span id="rollback-result">Rollback drill: not run yet.</span></li>
+        <li><strong>Rollback:</strong> Render dashboard → <code>heya-wrapped</code> → <strong>Events</strong> → the last good deploy → <strong>Rollback</strong>. <span id="rollback-result"><strong>Rollback drill (December 7):</strong> rolling back to the previous deploy took <strong>11.1 seconds</strong> from pressing Rollback to the old version being live. I then rolled forward to the newest deploy (<code>050c581</code>), and the health check at <code>/healthz</code> returned <code>{"ok": true}</code>.</span></li>
       </ul>
 
       <h3>Demo video</h3>
